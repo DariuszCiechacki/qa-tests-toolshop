@@ -1,10 +1,7 @@
 package io.github.qa.toolshop.test;
 
 import io.github.qa.toolshop.page.home.HomePage;
-import io.qameta.allure.Epic;
-import io.qameta.allure.Feature;
-import io.qameta.allure.Severity;
-import io.qameta.allure.Story;
+import io.qameta.allure.*;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
@@ -25,7 +22,8 @@ class OpenHomepageTest extends BaseTest {
         Assertions.assertTrue(page().title().contains("Toolshop "));
     }
 
-    HomePage navigateToHomePage() { // <-- IMPORTANT: not private
+    @Step("Open home page step")
+    HomePage navigateToHomePage() {
         page().navigate("https://practicesoftwaretesting.com/");
         return new HomePage();
     }
