@@ -1,6 +1,6 @@
 browserConfig:
   type: chromium          # Browser engine: chromium, firefox, webkit
-  channel: chrome       # Browser channel: chrome/msedge
+  channel:               # Leave empty to use bundled Chromium across environments
   headless: true          # Run in headless mode (true/false)
   slowMo: 0               # Delay actions (ms) – useful for debugging
 

@@ -17,13 +17,13 @@ class OpenHomepageTest extends BaseTest {
     @Story("User can open home page")
     @Severity(CRITICAL)
     @DisplayName("Open home page loads successfully")
-    void openHomePage() {
+    public void openHomePage() {
         navigateToHomePage();
         Assertions.assertTrue(page().title().toLowerCase().contains("toolshop"));
     }
 
     @Step("Open home page step")
-    HomePage navigateToHomePage() {
+    public HomePage navigateToHomePage() {
         page().navigate("https://practicesoftwaretesting.com/");
         return new HomePage();
     }
